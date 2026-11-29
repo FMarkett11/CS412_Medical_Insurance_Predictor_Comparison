@@ -6,4 +6,4 @@ Without Smoker,"['age', 'bmi', 'children', 'sex', 'region']",11070.039290892679,
 Without Gender,"['age', 'bmi', 'children', 'smoker', 'region']",6121.995216987533,5957.529931979729,4177.653337355684,0.8068517462232097
 Without Children,"['age', 'bmi', 'sex', 'smoker', 'region']",6151.187663740587,5952.147494708727,4175.91075358371,0.8072005950734586
 Without Age,"['bmi', 'children', 'sex', 'smoker', 'region']",7036.2242868009,7232.431421540405,5585.688910587357,0.7153396567332571
-Combined removals,"['age', 'bmi', 'children', 'sex', 'smoker']",6113.8493803455785,5991.820601004326,4198.111800474601,0.804621881177266
+Combined removals,"['age', 'bmi', 'children', 'smoker']",6112.291799577334,5992.875059638205,4198.592612356365,0.8045531086669289
