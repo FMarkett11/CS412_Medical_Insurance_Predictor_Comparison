@@ -24,3 +24,37 @@ NEXT STEPS
 Test additional data splits, get more data, maybe work alongside an actual Medicare company to make more applicable.
 
 More information can be seen in the final project proposal aswell as the notebook itself. 
+
+Additional Coding References
+
+https://scikit-learn.org/stable/
+
+https://numpy.org/doc/2.5/
+
+https://matplotlib.org/stable/index.html
+
+https://pandas.pydata.org/docs/
+
+https://docs.python.org/3/
+
+https://medium.com/geekculture/regularization-using-pipeline-gridsearchcv-f377946e39d1 
+
+https://www.geeksforgeeks.org/machine-learning/k-fold-cross-validation-in-machine-learning/
+
+https://www.geeksforgeeks.org/machine-learning/performing-feature-selection-with-gridsearchcv-in-sklearn/
+
+https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.merge.html
+
+https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html
+
+https://www.geeksforgeeks.org/machine-learning/ml-ridge-regressor-using-sklearn/
+
+https://medium.com/@adnan.mazraeh1993/scikit-learn-from-zero-to-hero-part-3-ridge-regression-and-classification-6e2408d226b2
+
+https://www.mathworks.com/help/stats/scikitlearnmodelpredict.html
+
+And many stackoverflow articles. Most of my coding help and prior ML knowledge came from.
+
+https://www.udemy.com/user/mike-x-cohen/
+
+Along with this course, the actual CS 412 material was very beneficial, I utilized every ML_X slideshow to an extreme when creating this project. I also used a few of the DL slides, though admittedly to a less extreme extent. Thank you for providing the necessary materials considering the strange circumstances.
